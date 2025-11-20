@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - {{ name }}</title>
+</head>
+<body>
+    <h1>หน้าแรก: ข้อมูลนักศึกษา</h1>
+    <p><strong>ชื่อ:</strong> {{ name }}</p>
+    <p><strong>รหัสนักศึกษา:</strong> {{ student_id }}</p>
+    
+    <img src="https://via.placeholder.com/150?text=Your+Photo" alt="รูปนักศึกษา" width="150">
+    
+    <hr>
+    <h3>ลิงก์ส่งงาน</h3>
+    <p><a href="{{ github_link }}" target="_blank">ลิงก์ GitHub Repository</a></p>
+    <p><a href="{{ dockerhub_link }}" target="_blank">ลิงก์ Docker Hub Image</a></p>
+    
+    <hr>
+    <ul>
+        <li><a href="/git">ไปยังหน้าสรุป Git / GitHub</a></li>
+        <li><a href="/docker">ไปยังหน้าสรุป Docker</a></li>
+    </ul>
+</body>
+</html>

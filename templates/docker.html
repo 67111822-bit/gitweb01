@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Docker Summary</title>
+</head>
+<body>
+    <h1>สรุป Docker: Image, Container, และการทำงาน</h1>
+    
+    <p><strong>Docker</strong> คือแพลตฟอร์มที่ใช้เทคโนโลยี **Container** เพื่อให้แอปพลิเคชันและ Dependency ทำงานได้อย่างสม่ำเสมอในทุกสภาพแวดล้อม</p>
+    
+    <h2>ขั้นตอนการใช้งาน</h2>
+    <ol>
+        <li>**การสร้าง Image (Build):** ใช้ไฟล์ **Dockerfile** เพื่อสร้าง Image ซึ่งเป็น Snapshot ของแอปพลิเคชันและ Environment
+            <pre><code>docker build -t your_image_name .</code></pre>
+        </li>
+        <li>**การสั่งทำงาน (Run):** สร้าง **Container** จาก Image และสั่งให้ทำงาน
+            <pre><code>docker run -d -p 8080:5000 your_image_name</code></pre>
+        </li>
+        <li>**การตรวจสอบ (Check):** ตรวจสอบสถานะ Container ที่กำลังทำงานอยู่
+            <pre><code>docker ps</code></pre>
+        </li>
+    </ol>
+    
+    
+    <hr>
+    <p><a href="/">กลับสู่หน้าหลัก (Home)</a></p>
+</body>
+</html>
